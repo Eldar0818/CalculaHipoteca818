@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora Hipotecaria PITI Avanzada</title>
+  <meta name="description" content="Calcula tu pago hipotecario completo PITI y cuánto puedes ahorrar con pagos extra. Incluye impuestos, seguros y simulación de ahorro de intereses.">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora Hipotecaria PITI Avanzada 🏡</h1>
+    <p>Calcula tu pago mensual total (PITI) y cuánto interés puedes ahorrar con pagos extra.</p>
+    <p class="currency-note">💬 Nota: Todos los valores se muestran en dólares estadounidenses (USD).</p>
+
+
+    <form id="mortgageForm">
+      <div class="input-group">
+        <label for="price">Precio de la vivienda ($):</label>
+        <input type="number" id="price" value="300000" min="1000" required />
+      </div>
+
+      <div class="input-group">
+        <label for="downPayment">Pago inicial ($):</label>
+        <input type="number" id="downPayment" value="60000" min="0" required />
+      </div>
+
+      <div class="input-group">
+        <label for="annualRate">Tasa de interés anual (%):</label>
+        <input type="number" id="annualRate" value="6.5" min="0.1" step="0.1" required />
+      </div>
+
+      <div class="input-group">
+        <label for="years">Plazo del préstamo (años):</label>
+        <input type="number" id="years" value="30" min="1" required />
+      </div>
+
+      <hr class="section-separator" />
+
+      <div class="input-group">
+        <label for="annualTax">Impuesto anual a la propiedad ($):</label>
+        <input type="number" id="annualTax" value="3600" min="0" />
+      </div>
+
+      <div class="input-group">
+        <label for="annualInsurance">Seguro anual de vivienda ($):</label>
+        <input type="number" id="annualInsurance" value="1200" min="0" />
+      </div>
+
+      <hr class="section-separator" />
+
+      <div class="input-group advanced-input">
+        <label for="extraPayment">Pago mensual extra al capital ($):</label>
+        <input type="number" id="extraPayment" value="0" min="0" />
+        <small>Ingresa una cantidad fija adicional para reducir intereses y plazo.</small>
+      </div>
+
+      <div class="button-group">
+        <button type="submit" id="calculateBtn">Calcular Hipoteca</button>
+        <button type="button" id="resetBtn" class="reset-button">Reiniciar</button>
+      </div>
+    </form>
+
+    <hr />
+
+    <div class="output-section">
+      <h2>Resultados del Cálculo</h2>
+      <div class="results-grid">
+        <div>
+          <span class="label">Pago total PITI:</span>
+          <span id="pitiPayment" class="result-value">---</span>
+        </div>
+        <div>
+          <span class="label">P&I (Capital e Interés):</span>
+          <span id="monthlyPayment" class="result-value">$0.00</span>
+        </div>
+        <div class="highlight-result">
+          <span class="label">Interés ahorrado con pagos extra:</span>
+          <span id="interestSaved" class="result-value">$0.00</span>
+        </div>
+        <div class="highlight-result">
+          <span class="label">Tiempo ahorrado en el préstamo:</span>
+          <span id="timeSaved" class="result-value">0 años, 0 meses</span>
+        </div>
+        <div>
+          <span class="label">Monto del préstamo:</span>
+          <span id="loanPrincipal" class="result-value">$0.00</span>
+        </div>
+        <div>
+          <span class="label">Interés total original:</span>
+          <span id="originalInterest" class="result-value">$0.00</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🧠 Sección informativa -->
+    <section class="info-section">
+      <h2>¿Qué es el pago PITI?</h2>
+      <p>
+        PITI es un acrónimo que representa los componentes principales de un pago hipotecario mensual:
+        <strong>Principal, Interés, Impuestos y Seguro (Principal, Interest, Taxes, Insurance).</strong>
+      </p>
+      <p>
+        Nuestra calculadora te permite estimar cuánto pagarás cada mes incluyendo estos factores, y además te muestra
+        cuánto puedes ahorrar si decides realizar pagos adicionales al capital.
+      </p>
+
+      <h3>Cómo usar esta calculadora</h3>
+      <ul>
+        <li>Introduce el precio de tu vivienda y el pago inicial.</li>
+        <li>Especifica la tasa de interés y el plazo de tu préstamo.</li>
+        <li>Agrega los impuestos y seguros anuales si los conoces.</li>
+        <li>Opcionalmente, ingresa un monto mensual extra para simular el ahorro de intereses.</li>
+      </ul>
+
+      <p>
+        Este cálculo es una estimación. Consulta con tu banco o asesor hipotecario para obtener cifras exactas.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        © 2025 Calculadora Hipotecaria PITI Avanzada |
+        <a href="privacy.html">Política de Privacidad</a>
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

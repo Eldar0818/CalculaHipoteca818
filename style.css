@@ -1,0 +1,260 @@
+/* --- Estilos Globales y Base --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e6f0ff;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  max-width: 700px;
+  width: 100%;
+}
+
+h1 {
+  color: #1a5e9b;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.currency-note {
+  text-align: center;
+  font-size: 0.9em;
+  color: #666;
+  background-color: #f8f9fa;
+  border-left: 4px solid #007bff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: -10px auto 25px auto;
+  max-width: 90%;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #ccc;
+  margin: 25px 0;
+}
+
+/* --- Estilos de Formulario e Inputs --- */
+.input-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #1a5e9b;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c0c0c0;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+small {
+  display: block;
+  margin-top: 5px;
+  color: #777;
+  font-size: 0.85em;
+}
+
+.section-separator {
+  margin: 30px 0;
+  border: 0;
+  height: 3px;
+  background: #007bff;
+  opacity: 0.1;
+}
+
+/* --- Botones --- */
+.button-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.button-group button {
+  flex-grow: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  font-weight: bold;
+}
+
+#calculateBtn {
+  background-color: #007bff;
+  color: white;
+}
+
+#calculateBtn:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+.reset-button {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.reset-button:hover {
+  background-color: #e0a800;
+  transform: translateY(-1px);
+}
+
+/* --- Sección de Resultados --- */
+.output-section h2 {
+  color: #1a5e9b;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  text-align: center;
+}
+
+.results-grid > div {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.results-grid > div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.label {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.result-value {
+  font-size: 1.4em;
+  font-weight: 800;
+  color: #333;
+}
+
+#pitiPayment {
+  color: #007bff;
+  font-size: 1.8em;
+}
+
+.highlight-result {
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+}
+
+.highlight-result .result-value {
+  color: #155724;
+  font-size: 1.6em;
+}
+
+/* --- Nueva Sección Informativa --- */
+.info-section {
+  margin-top: 40px;
+  background-color: #f0f7ff;
+  border-left: 5px solid #1a5e9b;
+  padding: 25px 20px;
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+.info-section h2 {
+  color: #1a5e9b;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.info-section h3 {
+  color: #0056b3;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.info-section p {
+  text-align: left;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.info-section ul {
+  margin-left: 20px;
+  color: #333;
+}
+
+.info-section li {
+  margin-bottom: 8px;
+}
+
+/* --- Pie de página --- */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #666;
+}
+
+footer a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* --- Accesibilidad --- */
+button:focus,
+input:focus {
+  outline: 3px solid #80bdff;
+  outline-offset: 2px;
+}
+
+/* --- Diseño Responsivo --- */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .info-section {
+    padding: 20px 15px;
+  }
+}
